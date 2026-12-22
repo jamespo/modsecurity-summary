@@ -1,0 +1,14 @@
+# Example / real audit logs — not part of the source
+*.log
+modsec_audit.log
+
+# Python build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
