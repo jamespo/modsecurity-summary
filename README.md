@@ -15,6 +15,9 @@ pip install -e .
 
 # with terminal charts (adds the plotext dependency):
 pip install '.[charts]'
+
+# into path with uv
+uv tool install git+https://github.com/jamespo/modsecurity-summary.git
 ```
 
 This installs a `modsec-summary` console script. Python 3.8+ is required. The
